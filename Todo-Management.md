@@ -36,4 +36,4 @@ Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi 
 | `search`       | Cerca i todo per titolo o descrizione (viene richiesto il termine di ricerca)                           |
 | `assign`       | Assegna o rimuove un todo da un progetto (viene richiesto l’ID del todo e l’ID del progetto, lasciare vuoto per rimuovere) |
 | `view`         | Visualizza i dettagli di un todo (viene richiesto l’ID)                                                 |
-| `back` o `b`   | Torna al Menù Principale                                                                                |
+| `back`         | Torna al Menù Principale                                                                                |
