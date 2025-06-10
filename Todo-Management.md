@@ -24,20 +24,16 @@ Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi 
 ### Comandi e “shortcut”
 
 Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi testuali:
+### Comandi e “shortcut”
 
-| Comando                    | Azione                                                |
-|----------------------------|-------------------------------------------------------|
-| `create`                   | Crea un nuovo todo                                    |
-| `list`                     | Visualizza tutti i todo                               |
-| `edit <id>`                | Modifica il todo con ID `<id>`                        |
-| `delete <id>`              | Elimina il todo con ID `<id>`                         |
-| `view <id>`                | Mostra i dettagli del todo con ID `<id>`              |
-| `status <id>`              | Aggiorna lo stato del todo con ID `<id>`              |
-| `complete <id>`            | Segna come completato il todo con ID `<id>`           |
-| `overdue`                  | Elenca tutti i todo scaduti                           |
-| `stats`                    | Mostra le statistiche aggregate sui todo              |
-| `priority`                 | Visualizza i todo filtrati per priorità               |
-| `search <term>`            | Cerca i todo il cui titolo o descrizione contiene `<term>` |
-| `assign <id> [proj_id]`    | Assegna (`proj_id`) o rimuove (`vuoto`) il todo con ID `<id>` da un progetto |
-| `back` o `b`               | Torna al Menù Principale                              |
-| `quit` o `q`               | Esci dall’applicazione                                 |
+| Comando        | Azione                                                                                                  |
+|----------------|---------------------------------------------------------------------------------------------------------|
+| `create`       | Crea un nuovo todo (richiede titolo, descrizione, data di scadenza e priorità)                          |
+| `list`         | Visualizza tutti i todo                                                                                 |
+| `edit`         | Modifica un todo (viene richiesto l’ID e quindi i nuovi valori)                                         |
+| `delete`       | Elimina un todo (viene richiesto l’ID)                                                                  |
+| `status`       | Aggiorna lo stato di un todo (viene richiesto l’ID e poi il nuovo stato)                                |
+| `search`       | Cerca i todo per titolo o descrizione (viene richiesto il termine di ricerca)                           |
+| `assign`       | Assegna o rimuove un todo da un progetto (viene richiesto l’ID del todo e l’ID del progetto, lasciare vuoto per rimuovere) |
+| `view`         | Visualizza i dettagli di un todo (viene richiesto l’ID)                                                 |
+| `back` o `b`   | Torna al Menù Principale                                                                                |
