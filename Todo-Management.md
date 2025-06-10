@@ -4,45 +4,15 @@
 
 Da questo menu l’utente può eseguire tutte le operazioni sui todo:
 
-1. **Crea un nuovo todo**  
-2. **Visualizza tutti i todo**  
-3. **Modifica un todo**  
-4. **Elimina un todo**  
-5. **Visualizza dettagli di un todo**  
-6. **Aggiorna stato di un todo**  
-7. **Segna un todo come completato**  
-8. **Mostra i todo scaduti**  
-9. **Visualizza statistiche sui todo**  
-10. **Visualizza i todo per priorità**  
-11. **Cerca todo per titolo o descrizione**  
-12. **Assegna o rimuovi un todo da un progetto**  
-13. **Torna al Menù Principale**  
-
----
-
-### Comandi e “shortcut”
-
-Oltre all’inserimento numerico (1–13), è possibile usare i seguenti comandi testuali:
-
-## Menu Gestione Todo
-
-![Todo Management Menu](https://github.com/user-attachments/assets/01ad0df4-c743-4b95-ae72-59a3926d9541)
-
-Da questo menu l’utente può eseguire tutte le operazioni sui todo:
-
-1. **Crea un nuovo todo**  
-2. **Visualizza tutti i todo**  
-3. **Modifica un todo**  
-4. **Elimina un todo**  
-5. **Visualizza dettagli di un todo**  
-6. **Aggiorna stato di un todo**  
-7. **Segna un todo come completato**  
-8. **Mostra i todo scaduti**  
-9. **Visualizza statistiche sui todo**  
-10. **Visualizza i todo per priorità**  
-11. **Cerca todo per titolo o descrizione**  
-12. **Assegna o rimuovi un todo da un progetto**  
-13. **Torna al Menù Principale**  
+* **Crea un nuovo todo**  
+* **Visualizza tutti i todo**  
+* **Modifica un todo**  
+* **Elimina un todo**  
+* **Visualizza dettagli di un todo**  
+* **Aggiorna stato di un todo**  
+* **Cerca todo per titolo o descrizione**  
+* **Assegna o rimuovi un todo da un progetto**  
+* **Torna al Menù Principale**  
 
 ---
 
