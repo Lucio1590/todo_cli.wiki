@@ -29,11 +29,10 @@ Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi 
 | Comando        | Azione                                                                                                  |
 |----------------|---------------------------------------------------------------------------------------------------------|
 | `create`       | Crea un nuovo todo (richiede titolo, descrizione, data di scadenza e priorità)                          |
-| `list`         | Visualizza tutti i todo                                                                                 |
+| `list` o `view`| Visualizza tutti i todo                                                                                 |
 | `edit`         | Modifica un todo (viene richiesto l’ID e quindi i nuovi valori)                                         |
 | `delete`       | Elimina un todo (viene richiesto l’ID)                                                                  |
 | `status`       | Aggiorna lo stato di un todo (viene richiesto l’ID e poi il nuovo stato)                                |
 | `search`       | Cerca i todo per titolo o descrizione (viene richiesto il termine di ricerca)                           |
-| `assign`       | Assegna o rimuove un todo da un progetto (viene richiesto l’ID del todo e l’ID del progetto, lasciare vuoto per rimuovere) |
-| `view`         | Visualizza i dettagli di un todo (viene richiesto l’ID)                                                 |
+| `assign`       | Assegna o rimuove un todo da un progetto (viene richiesto l’ID del todo e l’ID del progetto, lasciare vuoto per rimuovere) |                                             |
 | `back`         | Torna al Menù Principale                                                                                |
