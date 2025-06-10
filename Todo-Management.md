@@ -18,12 +18,12 @@ Da questo menu l’utente può eseguire tutte le operazioni sui todo:
 
 ### Comandi e “shortcut”
 
-Oltre all’inserimento numerico (1–13), è possibile usare i seguenti comandi testuali:
+Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi testuali:
 
 
 ### Comandi e “shortcut”
 
-Oltre all’inserimento numerico (1–13), è possibile usare i seguenti comandi testuali:
+Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi testuali:
 
 | Comando                    | Azione                                                |
 |----------------------------|-------------------------------------------------------|
