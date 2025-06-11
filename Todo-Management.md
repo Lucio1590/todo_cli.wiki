@@ -20,12 +20,6 @@ Da questo menu l’utente può eseguire tutte le operazioni sui todo:
 
 Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi testuali:
 
-
-### Comandi e “shortcut”
-
-Oltre all’inserimento numerico (1–9), è possibile usare i seguenti comandi testuali:
-### Comandi e “shortcut”
-
 | Comando        | Azione                                                                                                  |
 |----------------|---------------------------------------------------------------------------------------------------------|
 | `create`       | Crea un nuovo todo (richiede titolo, descrizione, data di scadenza e priorità)                          |
