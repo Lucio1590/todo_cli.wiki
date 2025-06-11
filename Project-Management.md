@@ -1,5 +1,8 @@
 ## Menu Gestione Progetti
 
+![Screenshot Menu Gestione Progetti](https://github.com/user-attachments/assets/d3ec25d1-5df4-4802-875b-5e8c443dd010)
+
+
 Da questo menu l’utente può:
 
 1. **Crea un nuovo progetto**  
